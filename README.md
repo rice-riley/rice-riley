@@ -21,7 +21,3 @@ Generates language bindings for Go libraries. Point it at a Go package and it pr
 **[dotfiles](https://github.com/rice-riley/dotfiles)** · creator
 
 A small CLI that installs dotfiles from a YAML manifest, published on PyPI as [`dotfiles-installer`](https://pypi.org/project/dotfiles-installer/). The repo also holds my own Neovim, tmux, Zsh, and Ghostty setup.
-
-### Tools
-
-Go · Python · Shell · Kubernetes · Helm · Prometheus · Grafana · Neovim
