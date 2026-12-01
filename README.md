@@ -25,7 +25,3 @@ A small CLI that installs dotfiles from a YAML manifest, published on PyPI as [`
 ### Tools
 
 Go · Python · Shell · Kubernetes · Helm · Prometheus · Grafana · Neovim
-
-### Get in touch
-
-[LinkedIn](https://www.linkedin.com/in/riley-rice32/) · [X](https://x.com/rice_riley_59) · [Email](mailto:riceriley59@gmail.com)
