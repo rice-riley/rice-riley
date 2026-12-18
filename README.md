@@ -14,10 +14,10 @@ A Kubernetes operator that acts as a package manager for the hosts in a cluster.
 - Added the paused, disabled, waiting, and blocked statuses, the operator's status and state metrics, and the Grafana dashboards that ship with it.
 - Wrote the `tuned` and `kdump` packages in [nodewright-packages](https://github.com/NVIDIA/nodewright-packages).
 
-**[GoAnywhere](https://github.com/goriles/goanywhere)** · creator
+**[GoAnywhere](https://github.com/goriles/goanywhere)** · creator & lead maintainer
 
 Generates language bindings for Go libraries. Point it at a Go package and it produces a C shared library or a Python `ctypes` module, so the same code can be called from other languages.
 
-**[dotfiles](https://github.com/rice-riley/dotfiles)** · creator
+**[dotfiles](https://github.com/rice-riley/dotfiles)** · creator & lead maintainer
 
 A small CLI that installs dotfiles from a YAML manifest, published on PyPI as [`dotfiles-installer`](https://pypi.org/project/dotfiles-installer/). The repo also holds my own Neovim, tmux, Zsh, and Ghostty setup.
